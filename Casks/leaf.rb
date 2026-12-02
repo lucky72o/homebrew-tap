@@ -1,6 +1,6 @@
 cask "leaf" do
-  version "0.1.1"
-  sha256 "a0d1845acdd2d004672f17f08f61e75b8f7cf9757569ca1f30b22c903b2bc0cb"
+  version "0.1.2"
+  sha256 "5d576d74d5417857831d10c95da7c31ca1761cb84ae678934aa7901d361049cc"
 
   url "https://github.com/lucky72o/homebrew-tap/releases/download/leaf-#{version}/Leaf-#{version}.zip"
   name "Leaf"
